@@ -5,7 +5,7 @@ export const skills = [
   },
   {
     category: 'Frontend',
-    items: ['React', 'React Native', 'Tailwind CSS'],
+    items: ['React', 'Tailwind CSS'],
   },
   {
     category: 'Desktop',
@@ -25,7 +25,11 @@ export const skills = [
   },
   {
     category: 'Mobile',
-    items: ['iOS', 'Android'],
+    items: ['React Native', 'Expo Dev', 'iOS', 'Android'],
+  },
+  {
+    category: 'AI Tools',
+    items: ['Claude', 'Gemini', 'Antigravity', 'Cursor', 'Agents', 'Skills'],
   },
 ];
 
@@ -74,39 +78,39 @@ export const projects = [
 
 export const timeline = [
   {
-    year: '2024 — Present',
-    role: 'Full Stack Developer',
-    company: 'Current Position',
+    year: '2021 — Present',
+    role: 'Frontend Developer',
+    company: 'Recursiva',
     description:
-      'Building a university course enrollment platform. Real-time WebSocket communication, high concurrency architecture, Cloudflare Workers edge deployment.',
-    tech: ['TypeScript', 'WebSockets', 'Cloudflare Workers', 'Node.js'],
+      'React Native mobile development at a software factory based in CABA, Buenos Aires. Working remotely on commercial client projects.',
+    tech: ['React Native', 'TypeScript', 'iOS', 'Android'],
     current: true,
   },
   {
-    year: '2023',
-    role: 'Mobile Developer',
-    company: 'Personal Projects',
+    year: '2020 — 2021',
+    role: 'University Intern',
+    company: 'Municipio de Capitán Sarmiento',
     description:
-      'Developed cross-platform iOS and Android applications using React Native. Implemented offline-first patterns and local database sync.',
-    tech: ['React Native', 'TypeScript', 'iOS', 'Android'],
+      'Built civic tech suite with a 3-person university team: municipal website, citizen complaints & suggestions platform, Android app for municipal payments and appointments, and an emergency citizen security app with real-time GPS dispatch.',
+    tech: ['Android', 'JavaScript', 'HTML', 'CSS'],
     current: false,
   },
   {
-    year: '2022',
-    role: 'Frontend Developer',
-    company: 'Personal Projects',
+    year: '2019',
+    role: 'Teaching Assistant',
+    company: 'UNSAdA',
     description:
-      'Built web apps and desktop apps using React, Tauri and Tailwind CSS. Focused on performance and UX.',
-    tech: ['React', 'Tauri', 'Tailwind CSS', 'TypeScript'],
+      'Assisted students in the Algorithms & Programming course. Ran supplemental classes and resolved doubts on difficult topics.',
+    tech: ['Algorithms', 'Programming'],
     current: false,
   },
   {
-    year: '2021',
-    role: 'Backend Developer',
-    company: 'Personal Projects',
+    year: '2018 — 2019',
+    role: 'IT Scholarship (Becario TICs)',
+    company: 'UNSAdA',
     description:
-      'Started backend development with Node.js, designed relational schemas with PostgreSQL and MySQL, REST API architecture.',
-    tech: ['Node.js', 'PostgreSQL', 'MySQL', 'JavaScript'],
+      'Assistant to the head of the university systems department. Supported IT operations across San Antonio de Areco and Baradero campuses.',
+    tech: ['IT Support', 'Systems'],
     current: false,
   },
 ];

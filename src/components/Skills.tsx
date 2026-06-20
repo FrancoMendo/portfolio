@@ -20,7 +20,14 @@ const techColors: Record<string, string> = {
   'Cloudflare Workers': '#f38020',
   Wrangler: '#f38020',
   WebSockets: '#7c3aed',
+  'Expo Dev': '#000020',
   iOS: '#555555',
+  Claude: '#D97706',
+  Gemini: '#4285F4',
+  Antigravity: '#8B5CF6',
+  Cursor: '#ffffff',
+  Agents: '#10b981',
+  Skills: '#6366f1',
   Android: '#3ddc84',
 };
 
